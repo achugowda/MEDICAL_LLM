@@ -1,0 +1,39 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.DS_Store
+*.so
+*.dll
+*.log
+
+# Virtual environments
+venv/
+.venv/
+env/
+medical_llm_env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local data caches and artifacts
+data/processed_medical_dataset/
+logs/
+outputs/
+
+# Large model artifacts (use huggingface hub or similar instead)
+models/medical_llm_finetuned/
+
+# Secrets / local env files
+.env
+.env.*
+secrets.toml
+
+# OS / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
